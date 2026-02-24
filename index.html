@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Your Name</title>
+    <meta
+      name="description"
+      content="Your Name — engineer, designer, writer. Personal website and links."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#">yourname.dev</a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#now">Now</a>
+        <a href="#links">Links</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="about" class="hero">
+        <p class="status">Currently building thoughtful software.</p>
+        <h1>
+          Hey, I’m <span>Your Name</span>.
+        </h1>
+        <p class="lead">
+          I make products, write about technology, and help teams ship better.
+          This is my small corner of the internet.
+        </p>
+        <div class="cta-row">
+          <a class="button solid" href="mailto:you@example.com">Email me</a>
+          <a class="button" href="#links">See links</a>
+        </div>
+      </section>
+
+      <section id="now" class="panel-grid" aria-label="Now section">
+        <article class="panel">
+          <h2>Now</h2>
+          <p>
+            Focusing on AI-assisted product workflows, web performance, and
+            writing in public every week.
+          </p>
+        </article>
+        <article class="panel">
+          <h2>Recent Work</h2>
+          <ul>
+            <li><a href="#">Project One</a> — design + engineering</li>
+            <li><a href="#">Project Two</a> — product strategy</li>
+            <li><a href="#">Project Three</a> — developer tooling</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h2>Writing</h2>
+          <ul>
+            <li><a href="#">How I scope product bets</a></li>
+            <li><a href="#">Designing for speed and clarity</a></li>
+            <li><a href="#">What I learned shipping in public</a></li>
+          </ul>
+        </article>
+      </section>
+
+      <section id="links" class="links">
+        <a href="#">GitHub</a>
+        <a href="#">X / Twitter</a>
+        <a href="#">LinkedIn</a>
+        <a href="#">Newsletter</a>
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> Your Name</p>
+      <p>Made with HTML + CSS.</p>
+    </footer>
+
+    <script>
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  </body>
+</html>
